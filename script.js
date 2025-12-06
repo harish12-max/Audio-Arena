@@ -22,12 +22,12 @@ async function loadSound(name, url) {
 }
 
 
-loadSound("dog", "sounds/dog.wav");
-loadSound("cat", "sounds/cat.wav");
-loadSound("laugh", "sounds/laugh.wav");
-loadSound("lambo", "sounds/lambo.mp3");
-loadSound("clap", "sounds/clap.wav");
-loadSound("bell", "sounds/bell.wav");
+loadSound("dog", "dog.wav");
+loadSound("cat", "cat.wav");
+loadSound("laugh", "laugh.wav");
+loadSound("lambo", "lambo.mp3");
+loadSound("clap", "clap.wav");
+loadSound("bell", "bell.wav");
 
 
 
@@ -76,6 +76,7 @@ muteBtn.addEventListener("click", () => {
         volumeText.textContent = Math.round(lastVolume * 100) + "%";
     }
 });
+
 
 
 
