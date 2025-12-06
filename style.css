@@ -1,0 +1,165 @@
+* {
+    font-family: "Edu SA Hand", cursive;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+body {
+    padding: 10px;
+    margin: 10px;
+    background: linear-gradient(135deg, #b7c3f3, #c8b6ff, #ffd6ff);
+    color: #2d2a32;
+}
+
+
+.audio-head {
+    font-size: 40px;
+    text-align: center;
+    padding: 10px;
+    margin: 30px auto;
+    color: #4b3f72;
+    text-shadow: 0 0 8px rgba(150, 80, 255, 0.25);
+}
+
+
+.main-cont {
+    width: 500px;
+    min-height: 600px;
+    border: 2px solid rgba(100, 70, 160, 0.3);
+    border-radius: 30px;
+    margin: 0 auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 0 20px rgba(80, 40, 150, 0.25);
+}
+
+.audio-arena {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 92%;
+    height: 250px;
+    padding: 20px;
+    margin-top: 30px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    border: 1px solid rgba(150, 120, 200, 0.25);
+    box-shadow: 0 0 18px rgba(150, 120, 220, 0.25);
+}
+
+
+.sound-cont {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    width: 100%;
+    justify-items: center;
+}
+
+
+.sound-btn {
+    width: 160px;
+    height: 70px;
+    border-radius: 20px;
+    font-size: 24px;
+    border: none;
+    background: linear-gradient(135deg, #d3caff, #e8daff);
+    color: #3d2f66;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: 0.3s ease;
+    box-shadow: 0 0 12px rgba(140, 100, 200, 0.25);
+}
+
+.sound-btn:hover {
+    transform: scale(1.09);
+    background: linear-gradient(135deg, #c7b8ff, #f2e5ff);
+    color: #4a2c82;
+    box-shadow: 0 0 18px rgba(110, 70, 200, 0.4);
+    cursor: pointer;
+}
+
+
+.volume-control {
+    display: flex;  
+    align-items: center;
+    gap: 12px;
+    margin: 20px auto;
+    width: 250px;
+    font-size: 24px;
+    color: #3d2f66; 
+}
+
+.volume-control input[type="range"] {
+    width: 150px;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 4px;
+    outline: none;
+    cursor: pointer;
+    box-shadow: 0 0 6px rgba(140, 100, 200, 0.25);
+    transition: 0.2s ease;
+}
+
+.volume-control input[type="range"]::-webkit-slider-thumb {
+    
+    width: 18px;
+    height: 18px;
+    background: #4a2c82;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(74, 44, 130, 0.5);
+    transition: 0.2s ease;
+}
+
+.volume-control input[type="range"]::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+}
+
+
+.volume-control input[type="range"]::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    background: #4a2c82;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(74, 44, 130, 0.5);
+    transition: 0.2s ease;
+}
+
+
+.volume-control #volume-percentage {
+    font-weight: bold;
+    color: #4a2c82;
+}
+
+
+.mute {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 65px;
+    margin: 20px auto;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #d3caff, #e8daff);
+    color: #3d2f66;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 12px rgba(140, 100, 200, 0.25);
+    transition: 0.3s ease;
+    gap: 20px;
+}
+
+.mute:hover {
+    transform: scale(1.08);
+    background: linear-gradient(135deg, #c7b8ff, #f2e5ff);
+    color: #4a2c82;
+    box-shadow: 0 0 18px rgba(110, 70, 200, 0.4);
+}
+

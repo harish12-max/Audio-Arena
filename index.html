@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Arena</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Edu+SA+Hand:wght@400..700&family=Italianno&family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="main-cont">
+        <div class="audio-head">
+            <i class="fa-sharp fa-solid fa-music"></i>
+            <strong> Audio Arena</strong>
+        </div>
+
+
+        <!-- music-buttons -->
+        <div class="audio-arena">
+            <div class="sound-cont">
+                <button class="sound-btn" data-sound="dog">
+                    <i class="fa-sharp fa-solid fa-dog"></i>
+                    <strong> Dog</strong>
+                </button>
+                <button class="sound-btn" data-sound="cat">
+                    <i class="fa-sharp fa-solid fa-cat"></i>
+                    <strong> Cat</strong>
+                </button>
+                <button class="sound-btn" data-sound="laugh">
+                    <i class="fa-sharp fa-solid fa-laugh"></i>
+                    <strong>Laugh</strong>
+                </button>
+                <button class="sound-btn" data-sound="lambo">
+                    <i class="fa-duotone fa-solid fa-car"></i>
+                    <strong> Lambo</strong>
+                </button>
+                <button class="sound-btn" data-sound="clap">
+                    <i class="fa-solid fa-hands-clapping"></i>
+                    <strong> Clap</strong>
+                </button>
+                <button class="sound-btn" data-sound="bell">
+                    <i class="fa-solid fa-bell"></i>
+                    <strong>Bell</strong>
+                </button>
+            </div>
+
+
+        </div>
+        <div class="volume-control">
+            <label for="volume"><strong>Volume:</strong></label>
+            <input type="range" id="volume" min="0" max="1" step="0.01" value="">
+            <span id="volume-percentage">50%</span>
+        </div>
+
+
+        <div>
+            <button class="mute">
+                <strong> Mute</strong>
+                <i class="fa-solid fa-volume-high"></i>
+            </button>
+        </div>
+
+        <script src="script.js"></script>
+
+</body>
+
+</html>
